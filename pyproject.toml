@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ocephx"
-version = "1.0.1"
+version = "1.0"
 description = "Offline Ceph storage-cluster configuration auditor (cephx/msgr2/keyrings/RGW/CephFS)"
 readme = "README.md"
 requires-python = ">=3.8"
